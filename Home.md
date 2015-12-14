@@ -8,7 +8,7 @@ Reasons for this are:
 - Easy integration of other languages like: Fortran, C, C++, Haskell, ...
 - Numerical physics development environment. 
 
-Our philosophy is to use python as a glue code. Do all that nasty  controlling stuff within python and all heavy tasks in other languages like OpenCL, CUDA, ...
+`**Our philosophy is to use python as a glue code. Do all that nasty  controlling stuff within python and all heavy tasks in other languages like OpenCL, CUDA, ...**`
 
 We aim to split this prototype repo into several modules when we think the time is right:
 - gpupy.gl
